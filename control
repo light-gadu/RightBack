@@ -1,0 +1,11 @@
+Package: com.light.rightback
+Name: RightBack
+Version: 0.1
+Architecture: iphoneos-arm64
+Description: Android-style right-edge back gesture for iOS 15/16 rootless, with optional close-app when at root.
+Maintainer: Light Gadu
+Author: Light Gadu
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ashok.rightback
+Replaces: com.ashok.rightback

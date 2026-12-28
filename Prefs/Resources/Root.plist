@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>RightBack</string>
+			<key>footerText</key>
+			<string>Adds an Android-style edge back gesture to every app. Goes back in web views, pops navigation stacks, dismisses modals, and optionally closes the app at the root screen.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Enable RightBack</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>Enabled</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Behavior</string>
+			<key>footerText</key>
+			<string>Left-Edge Full Back enables back+close from the left edge too. Long Swipe to Close lets you drag extra far (2x) from anywhere in an app to jump straight to the Home Screen.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Close App When No Back</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>CloseAppWhenNoBack</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Also Close From Left Edge</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>LeftEdgeClosesApp</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Left-Edge Full Back Mode</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>LeftEdgeFullBack</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Long Swipe to Close App</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>LongSwipeClosesApp</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Disable in Landscape</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>DisableInLandscape</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Right Side Height Range (%)</string>
+			<key>footerText</key>
+			<string>0% = top of screen, 100% = bottom of screen (full height). Set Top and Bottom to limit the active swipe zone.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Top Start (%)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>min</key>
+			<real>0</real>
+			<key>max</key>
+			<real>95</real>
+			<key>default</key>
+			<real>0</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>RightMinYPercent</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Bottom End (%)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>min</key>
+			<real>5</real>
+			<key>max</key>
+			<real>100</real>
+			<key>default</key>
+			<real>100</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>RightMaxYPercent</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Left Side Height Range (%)</string>
+			<key>footerText</key>
+			<string>Applies when Left Edge Close or Left-Edge Full Back is enabled. Supports full screen height (0% to 100%).</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Top Start (%)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>min</key>
+			<real>0</real>
+			<key>max</key>
+			<real>95</real>
+			<key>default</key>
+			<real>0</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>LeftMinYPercent</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Bottom End (%)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>min</key>
+			<real>5</real>
+			<key>max</key>
+			<real>100</real>
+			<key>default</key>
+			<real>100</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>LeftMaxYPercent</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Preview Gesture Zones</string>
+			<key>action</key>
+			<string>previewZones:</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Reset Zones to Full Height (0-100%)</string>
+			<key>action</key>
+			<string>resetZones:</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Appearance &amp; Sensitivity</string>
+			<key>footerText</key>
+			<string>Choose the back pill style and drag distance (points) needed to trigger back or close.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Show Back Pill Indicator</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>ShowIndicator</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSegmentCell</string>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>PillStyle</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>Dark</string>
+				<string>Light</string>
+				<string>Blue</string>
+				<string>Minimal</string>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Haptic Feedback</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>HapticsEnabled</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Edge Grab Width (pt)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>min</key>
+			<real>14</real>
+			<key>max</key>
+			<real>56</real>
+			<key>default</key>
+			<real>28</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>EdgeWidth</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Diagonal Swipe Tolerance</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSegmentCell</string>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>DiagonalTolerance</string>
+			<key>default</key>
+			<integer>2</integer>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>Strict</string>
+				<string>Normal</string>
+				<string>Relaxed</string>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSTitleValueCell</string>
+			<key>label</key>
+			<string>Trigger Distance (pt)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>min</key>
+			<real>35</real>
+			<key>max</key>
+			<real>120</real>
+			<key>default</key>
+			<real>60</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.light.rightback</string>
+			<key>key</key>
+			<string>TriggerDistance</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>App Exceptions</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Excluded Apps</string>
+			<key>detail</key>
+			<string>RBExcludedAppsController</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>RightBack 0.1 — rootless tweak for Dopamine (iOS 15/16). Changes apply immediately.</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>RightBack</string>
+</dict>
+</plist>
